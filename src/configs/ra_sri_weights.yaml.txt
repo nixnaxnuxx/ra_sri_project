@@ -1,0 +1,14 @@
+kappa: 1.0
+epsilon: 1.0e-8
+
+weights:
+  E_ee: 0.35
+  E_q: 0.25
+  E_tau: 0.20
+  E_energy: 0.20
+
+reference:
+  E_ee: 0.02
+  E_q: 0.05
+  E_tau: 1.0
+  E_energy: 1.0
