@@ -1,0 +1,6 @@
+mujoco
+numpy
+pandas
+matplotlib
+scipy
+pyyaml
